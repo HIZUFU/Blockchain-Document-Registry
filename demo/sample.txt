@@ -1,0 +1,2 @@
+Prototype of a university document fingerprint registry.
+Demo document 2026-12-09.
