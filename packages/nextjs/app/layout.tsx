@@ -4,6 +4,7 @@ import "@scaffold-ui/components/styles.css";
 import { ThemeProvider } from "next-themes";
 import { ScaffoldEthAppWithProviders } from "~~/components/ScaffoldEthAppWithProviders";
 import "~~/styles/globals.css";
+import "~~/styles/registry.css";
 import { getMetadata } from "~~/utils/scaffold-eth/getMetadata";
 
 
