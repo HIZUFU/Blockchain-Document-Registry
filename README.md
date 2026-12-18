@@ -14,4 +14,9 @@
 
 Контракт, сценарий развёртывания и тесты находятся в `packages/hardhat`. Страницы чтения и записи находятся в `packages/nextjs/app`. Команда `yarn deploy` обновляет ABI фронтенда.
 
+## Команда проекта (группа РИ-340914)
+
+- **Дианов Андрей Игоревич** ([HIZUFU](https://github.com/HIZUFU)) — разработчик смарт-контракта (`DocumentRegistry.sol`, скрипт развёртывания, unit-тесты Hardhat).
+- **Петров Александр Сергеевич** ([Log1k3xgod](https://github.com/Log1k3xgod)) — разработчик фронтенда (интерфейс на Scaffold-ETH 2, вычисление SHA-256 в браузере, интеграция с контрактом и тестирование UI).
+
 [Условие итогового проекта](https://elearn.urfu.ru/mod/assign/view.php?id=233532) · [Scaffold-ETH 2](https://docs.scaffoldeth.io/)
